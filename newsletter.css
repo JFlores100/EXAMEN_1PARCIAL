@@ -1,0 +1,60 @@
+/* Estilo para la sección de Newsletter */
+.newsletter {
+  background-color: #f5f5f5; /* Fondo suave para la sección */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.newsletter-content h2 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.newsletter-content p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.newsletter input[type="email"] {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  width: 300px; /* Ancho del campo de texto */
+  margin-right: 10px; /* Espacio entre el input y el botón */
+}
+
+.newsletter button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #ffb100;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.newsletter button:hover {
+  background-color: #ff9900; /* Cambia el color al pasar el mouse */
+}
+
+/* Estilo para el pie de página */
+.copy {
+  text-align: center;
+  font-size: 16px;
+  color: white;
+  background-color: black;
+  padding: 15px 0;
+  position: relative;
+  bottom: 10px;
+}

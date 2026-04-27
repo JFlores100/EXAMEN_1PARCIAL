@@ -1,0 +1,49 @@
+/* Sección de Nosotros */
+.about-us {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* Fondo con la imagen */
+.about-us-bg {
+  position: relative;
+  overflow: hidden;
+  height: 700px;
+}
+
+.about-us-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+/* Contenido de la sección de nosotros */
+.about-us-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 1000px;
+}
+
+.about-us h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.about-us h3 {
+  font-size: 30px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.about-us p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
